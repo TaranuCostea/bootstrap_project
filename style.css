@@ -1,0 +1,31 @@
+:root {
+  --paper: #F2F4F1;
+  --ink: #1B2A41;
+  --teal: #2F6B5E;
+  --saffron: #E3A72F;
+  --band: #DDE5E0;
+  --roast-1: #C9A66B; --roast-2: #A8763E; --roast-3: #7A4B26; --roast-4: #4E2E19; --roast-5: #2A1A10;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.15rem;
+  line-height: 1.65;
+}
+
+h1, h2, h3, .navbar-brand, .btn, .form-label, .price {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+}
+h1{ font-weight: 800; font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1.02; letter-spacing: -0.02em; }
+h2 { font-weight: 700; font-size: clamp(1.8rem, 3.5vw, 2.6rem); letter-spacing: -0.01em; }
+h3 { font-weight: 700; font-size: 1.5rem; }
+p { max-width: 62ch; }
+.py-6 { padding-top: 5rem; padding-bottom: 5rem; }
+
+/* Navigare */
+.zori-nav { background: var(--paper); border-bottom: 1px solid rgba(27,42,65,.15); }
+.navbar-brand { font-weight: 800; font-size: 1.6rem; color: var(--ink); }
+.zori-nav .nav-link { font-family: "Bricolage Grotesque", sans-serif; font-weight: 500; color: var(--ink); }
+.zori-nav .nav-link:hover, .zori-nav .nav-link:focus-visible { color: var(--teal); }
