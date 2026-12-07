@@ -84,3 +84,7 @@ p { max-width: 62ch; }
 .form-control, .form-select { background: #fff; border: 2px solid var(--ink); border-radius: 0.5rem; }
 .form-label { font-weight: 500; }
 .ok { color: var(--teal); font-weight: 700; }
+/* Footer */
+.zori-footer { background: var(--ink); color: var(--paper); padding: 1.5rem 0; font-size: 1rem; }
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
