@@ -80,3 +80,7 @@ p { max-width: 62ch; }
   background: var(--teal); color: #fff; text-align: center; line-height: 2.4rem;
   font-family: "Bricolage Grotesque", sans-serif; font-weight: 700;
 }
+/* Formular */
+.form-control, .form-select { background: #fff; border: 2px solid var(--ink); border-radius: 0.5rem; }
+.form-label { font-weight: 500; }
+.ok { color: var(--teal); font-weight: 700; }

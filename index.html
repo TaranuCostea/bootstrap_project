@@ -159,6 +159,58 @@
         </div>
       </div>
     </section>
+    <section id="contact" class="py-6">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <h2>Comandă sau vino la o cafea</h2>
+            <p>
+              Str. Ștefan cel Mare 12, Bălți<br />Luni–Sâmbătă, 8:00–18:00<br />contact@zori.example
+            </p>
+          </div>
+          <div class="col-lg-7">
+            <form
+              class="row g-3"
+              onsubmit="
+                event.preventDefault();
+                this.querySelector('.ok').classList.remove('d-none');
+              "
+            >
+              <div class="col-md-6">
+                <label for="nume" class="form-label">Nume</label>
+                <input type="text" class="form-control" id="nume" required />
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required />
+              </div>
+              <div class="col-12">
+                <label for="cafea-alegere" class="form-label"
+                  >Ce cafea vrei?</label
+                >
+                <select class="form-select" id="cafea-alegere">
+                  <option>Etiopia Guji</option>
+                  <option>Brazilia Cerrado</option>
+                  <option>Casa Zori</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="mesaj" class="form-label">Mesaj</label>
+                <textarea class="form-control" id="mesaj" rows="3"></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-zori">
+                  Trimite comanda
+                </button>
+                <p class="ok d-none mt-3 mb-0">
+                  Comanda a fost trimisă. Te contactăm în cel mult o zi.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
