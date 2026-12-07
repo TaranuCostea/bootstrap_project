@@ -29,3 +29,31 @@ p { max-width: 62ch; }
 .navbar-brand { font-weight: 800; font-size: 1.6rem; color: var(--ink); }
 .zori-nav .nav-link { font-family: "Bricolage Grotesque", sans-serif; font-weight: 500; color: var(--ink); }
 .zori-nav .nav-link:hover, .zori-nav .nav-link:focus-visible { color: var(--teal); }
+/* Hero */
+.hero { padding: 5rem 0 4rem; }
+.hero .lead { font-size: 1.3rem; margin: 1.5rem 0 2rem; }
+
+.roast-scale { display: flex; flex-wrap: wrap; gap: 0; }
+.roast { flex: 1; height: 140px; }
+.roast:first-child { border-radius: 70px 0 0 70px; }
+.roast:nth-child(5) { border-radius: 0 70px 70px 0; }
+.r1 { background: var(--roast-1); } .r2 { background: var(--roast-2); } .r3 { background: var(--roast-3); }
+.r4 { background: var(--roast-4); } .r5 { background: var(--roast-5); }
+.roast-scale p { flex-basis: 100%; }
+
+/* Poze */
+.foto { margin: 0; overflow: hidden; background: #C9D3CD; border-radius: 1rem; }
+.foto img { display: block; width: 100%; height: 100%; object-fit: cover; color: transparent; }
+.foto-hero { aspect-ratio: 4 / 3; }
+.foto-card { aspect-ratio: 4 / 3; margin-bottom: 1.5rem; border-radius: 0.75rem; }
+.foto-proces { aspect-ratio: 1 / 1; margin-top: 1.5rem; }
+
+/* Butoane */
+.btn-zori {
+  background: var(--saffron); color: var(--ink); font-weight: 700;
+  border: 2px solid var(--ink); border-radius: 0.5rem; padding: 0.6rem 1.4rem;
+}
+.btn-zori:hover { background: var(--ink); color: var(--saffron); }
+.btn-zori:focus-visible, .form-control:focus-visible, .form-select:focus-visible, a:focus-visible {
+  outline: 3px solid var(--teal); outline-offset: 2px;
+}
