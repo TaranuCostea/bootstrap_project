@@ -57,3 +57,11 @@ p { max-width: 62ch; }
 .btn-zori:focus-visible, .form-control:focus-visible, .form-select:focus-visible, a:focus-visible {
   outline: 3px solid var(--teal); outline-offset: 2px;
 }
+/* Carduri cafea */
+.coffee { padding: 2rem; border-radius: 1.25rem; }
+.coffee .notes { font-style: italic; font-size: 1.2rem; }
+.coffee .price { font-weight: 700; font-size: 1.4rem; margin: 1.25rem 0 0; }
+.coffee .price span { font-weight: 500; font-size: 1rem; opacity: .8; }
+.c-light { background: var(--roast-1); color: var(--ink); }
+.c-mid   { background: var(--roast-3); color: #fff; }
+.c-dark  { background: var(--roast-5); color: #F2E6D4; }
