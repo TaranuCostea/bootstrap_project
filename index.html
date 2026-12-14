@@ -14,10 +14,12 @@
     />
     <link href="style.css" rel="stylesheet" />
   </head>
-  <body>
-    <nav class="navbar navbar-expand-lg sticky-top zori-nav">
+  <body class="bg-body-tertiary">
+    <nav
+      class="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top"
+    >
       <div class="container">
-        <a class="navbar-brand" href="#acasa">Zori</a>
+        <a class="navbar-brand fw-bold fs-3" href="#acasa">Zori</a>
         <button
           class="navbar-toggler"
           type="button"
@@ -30,12 +32,18 @@
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="meniu">
-          <ul class="navbar-nav ms-auto gap-lg-3">
+          <ul class="navbar-nav ms-auto">
             <li class="nav-item">
               <a class="nav-link" href="#cafea">Cafea</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="#proces">Cum prăjim</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#pareri">Păreri</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#intrebari">Întrebări</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="#contact">Contact</a>
@@ -44,113 +52,167 @@
         </div>
       </div>
     </nav>
-    <header id="acasa" class="hero">
-      <div class="container">
-        <div class="row align-items-end g-5">
-          <div class="col-lg-7">
-            <h1>Cafea prăjită<br />în fiecare dimineață.</h1>
-            <p class="lead">
-              Prăjim mic, în loturi de câte 5 kg, și livrăm în aceeași
-              săptămână. Boabele ajung la tine proaspete, nu după luni de
-              depozit.
-            </p>
-            <a href="#cafea" class="btn btn-zori btn-lg">Alege cafeaua</a>
+    <header id="acasa" class="container py-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <h1 class="display-3 fw-bold">Cafea prăjită în fiecare dimineață.</h1>
+          <p class="lead my-4">
+            Prăjim mic, în loturi de câte 5 kg, și livrăm în aceeași săptămână.
+            Boabele ajung la tine proaspete, nu după luni de depozit.
+          </p>
+          <a href="#cafea" class="btn btn-warning btn-lg">Alege cafeaua</a>
+        </div>
+        <div class="col-lg-5">
+          <div
+            class="ratio ratio-4x3 bg-body-secondary rounded overflow-hidden mb-4"
+          >
+            <img
+              src="/img/hero.avif"
+              class="object-fit-cover"
+              alt="Prăjitorul de cafea în lucru"
+            />
           </div>
-          <div class="col-lg-5">
-            <figure class="foto foto-hero mb-4">
-              <img src="/img/hero.avif" alt="Prăjitorul de cafea în lucru" />
-            </figure>
-            <div
-              class="roast-scale"
-              aria-label="Scara de prăjire de la deschis la închis"
-            >
-              <span class="roast r1"></span><span class="roast r2"></span
-              ><span class="roast r3"></span><span class="roast r4"></span
-              ><span class="roast r5"></span>
-              <p class="mb-0 mt-3 small">
-                De la prăjire deschisă la închisă: alegem treapta după boabă, nu
-                după obicei.
-              </p>
+          <div
+            class="progress-stacked rounded-pill"
+            style="height: 2.5rem"
+            role="img"
+            aria-label="Scara de prăjire de la deschis la închis"
+          >
+            <div class="progress" style="width: 25%">
+              <div class="progress-bar bg-warning-subtle"></div>
+            </div>
+            <div class="progress" style="width: 25%">
+              <div class="progress-bar bg-warning"></div>
+            </div>
+            <div class="progress" style="width: 25%">
+              <div class="progress-bar bg-secondary"></div>
+            </div>
+            <div class="progress" style="width: 25%">
+              <div class="progress-bar bg-dark"></div>
             </div>
           </div>
+          <p class="small mt-2 mb-0">
+            De la prăjire deschisă la închisă: alegem treapta după boabă.
+          </p>
         </div>
       </div>
     </header>
-    <section id="cafea" class="py-6">
+    <section class="bg-body-secondary py-4">
       <div class="container">
-        <h2 class="mb-5">Trei cafele, trei feluri de dimineață</h2>
-        <div class="row g-4">
-          <div class="col-md-4">
-            <article class="coffee c-light h-100">
-              <figure class="foto foto-card">
-                <img
-                  src="/img/OIP (3).webp"
-                  alt="Boabe de cafea Etiopia Guji"
-                />
-              </figure>
-              <h3>Etiopia Guji</h3>
-              <p class="notes">Floral, citrice, ceai negru</p>
-              <p>Prăjire deschisă. Potrivită pentru filtru și V60.</p>
-              <p class="price">62 lei <span>/ 250 g</span></p>
-            </article>
+        <div class="row text-center g-4">
+          <div class="col-6 col-md-3">
+            <p class="display-5 fw-bold mb-0">5 kg</p>
+            <p class="mb-0">cât prăjim odată</p>
           </div>
-          <div class="col-md-4">
-            <article class="coffee c-mid h-100">
-              <figure class="foto foto-card">
-                <img
-                  src="/img/OIP (4).webp"
-                  alt="Boabe de cafea Brazilia Cerrado"
-                />
-              </figure>
-              <h3>Brazilia Cerrado</h3>
-              <p class="notes">Alune, ciocolată cu lapte</p>
-              <p>
-                Prăjire medie. Echilibrată, bună și la espresso, și la filtru.
-              </p>
-              <p class="price">48 lei <span>/ 250 g</span></p>
-            </article>
+          <div class="col-6 col-md-3">
+            <p class="display-5 fw-bold mb-0">5 zile</p>
+            <p class="mb-0">de odihnă după prăjire</p>
           </div>
-          <div class="col-md-4">
-            <article class="coffee c-dark h-100">
-              <figure class="foto foto-card">
-                <img src="/img/OIP (5).webp" alt="Boabe de cafea Casa Zori" />
-              </figure>
-              <h3>Casa Zori</h3>
-              <p class="notes">Cacao amăruie, caramel ars</p>
-              <p>Prăjire închisă. Pentru espresso și cafea cu lapte.</p>
-              <p class="price">44 lei <span>/ 250 g</span></p>
-            </article>
+          <div class="col-6 col-md-3">
+            <p class="display-5 fw-bold mb-0">3</p>
+            <p class="mb-0">origini în fiecare sezon</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <p class="display-5 fw-bold mb-0">48 h</p>
+            <p class="mb-0">până pleacă comanda</p>
           </div>
         </div>
       </div>
     </section>
-    <section id="proces" class="py-6 band">
+    <section id="cafea" class="container py-5">
+      <h2 class="fw-bold mb-5">Trei cafele, trei feluri de dimineață</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <article class="card h-100 border-0 bg-warning-subtle">
+            <div class="ratio ratio-4x3 bg-body-secondary">
+              <img
+                src="/img/OIP (3).webp"
+                class="card-img-top object-fit-cover"
+                alt="Boabe de cafea Etiopia Guji"
+              />
+            </div>
+            <div class="card-body p-4">
+              <h3 class="card-title fw-bold">Etiopia Guji</h3>
+              <p class="fst-italic">Floral, citrice, ceai negru</p>
+              <p>Prăjire deschisă. Potrivită pentru filtru și V60.</p>
+              <p class="fs-4 fw-bold mb-0">
+                62 lei <small class="fs-6 fw-normal">/ 250 g</small>
+              </p>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="card h-100 border-0 text-bg-secondary">
+            <div class="ratio ratio-4x3 bg-body-secondary">
+              <img
+                src="/img/OIP (4).webp"
+                class="card-img-top object-fit-cover"
+                alt="Boabe de cafea Brazilia Cerrado"
+              />
+            </div>
+            <div class="card-body p-4">
+              <h3 class="card-title fw-bold">Brazilia Cerrado</h3>
+              <p class="fst-italic">Alune, ciocolată cu lapte</p>
+              <p>
+                Prăjire medie. Echilibrată, bună și la espresso, și la filtru.
+              </p>
+              <p class="fs-4 fw-bold mb-0">
+                48 lei <small class="fs-6 fw-normal">/ 250 g</small>
+              </p>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="card h-100 border-0 text-bg-dark">
+            <div class="ratio ratio-4x3 bg-body-secondary">
+              <img
+                src="/img/OIP (5).webp"
+                class="card-img-top object-fit-cover"
+                alt="Boabe de cafea Casa Zori"
+              />
+            </div>
+            <div class="card-body p-4">
+              <h3 class="card-title fw-bold">Casa Zori</h3>
+              <p class="fst-italic">Cacao amăruie, caramel ars</p>
+              <p>Prăjire închisă. Pentru espresso și cafea cu lapte.</p>
+              <p class="fs-4 fw-bold mb-0">
+                44 lei <small class="fs-6 fw-normal">/ 250 g</small>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="proces" class="bg-body-secondary py-5">
       <div class="container">
         <div class="row g-5">
           <div class="col-lg-4">
-            <h2>Cum prăjim</h2>
+            <h2 class="fw-bold">Cum prăjim</h2>
             <p>Același drum pentru fiecare lot, în patru pași.</p>
-            <figure class="foto foto-proces">
+            <div
+              class="ratio ratio-1x1 bg-body-tertiary rounded overflow-hidden"
+            >
               <img
                 src="/img/premium_photo-1675435644687-562e8042b9db.avif"
+                class="object-fit-cover"
                 alt="Boabe în timpul prăjirii"
               />
-            </figure>
+            </div>
           </div>
           <div class="col-lg-8">
-            <ol class="steps list-unstyled mb-0">
-              <li>
+            <ol class="list-group list-group-numbered list-group-flush">
+              <li class="list-group-item bg-transparent py-3">
                 <strong>Selectăm boabele verzi</strong> direct de la importatori
                 care ne spun fermă și altitudine.
               </li>
-              <li>
+              <li class="list-group-item bg-transparent py-3">
                 <strong>Prăjim 12–14 minute</strong>, cu profil notat pentru
                 fiecare lot.
               </li>
-              <li>
+              <li class="list-group-item bg-transparent py-3">
                 <strong>Lăsăm 5 zile la odihnă</strong>, ca gustul să se așeze.
               </li>
-              <li>
+              <li class="list-group-item bg-transparent py-3">
                 <strong>Ambalăm și trimitem</strong> cu data prăjirii scrisă pe
                 pungă.
               </li>
@@ -159,61 +221,185 @@
         </div>
       </div>
     </section>
-    <section id="contact" class="py-6">
+    <section id="pareri" class="container py-5">
+      <h2 class="fw-bold mb-5">Ce spun clienții</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <figure class="card h-100 border-0 shadow-sm p-4 mb-0">
+            <blockquote class="mb-3">
+              „Prima cafea în care am simțit cu adevărat citricele. O iau
+              lunar.”
+            </blockquote>
+            <figcaption class="small fw-bold mt-auto">Maria, Bălți</figcaption>
+          </figure>
+        </div>
+        <div class="col-md-4">
+          <figure class="card h-100 border-0 shadow-sm p-4 mb-0">
+            <blockquote class="mb-3">
+              „Data prăjirii pe pungă mi-a schimbat felul în care aleg cafeaua.”
+            </blockquote>
+            <figcaption class="small fw-bold mt-auto">
+              Andrei, Chișinău
+            </figcaption>
+          </figure>
+        </div>
+        <div class="col-md-4">
+          <figure class="card h-100 border-0 shadow-sm p-4 mb-0">
+            <blockquote class="mb-3">
+              „Casa Zori merge perfect cu lapte. Diminețile mele încep cu ea.”
+            </blockquote>
+            <figcaption class="small fw-bold mt-auto">
+              Elena, Fălești
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section id="intrebari" class="bg-body-secondary py-5">
       <div class="container">
-        <div class="row g-5">
-          <div class="col-lg-5">
-            <h2>Comandă sau vino la o cafea</h2>
-            <p>
-              Str. Ștefan cel Mare 12, Bălți<br />Luni–Sâmbătă, 8:00–18:00<br />contact@zori.example
-            </p>
-          </div>
-          <div class="col-lg-7">
-            <form
-              class="row g-3"
-              onsubmit="
-                event.preventDefault();
-                this.querySelector('.ok').classList.remove('d-none');
-              "
-            >
-              <div class="col-md-6">
-                <label for="nume" class="form-label">Nume</label>
-                <input type="text" class="form-control" id="nume" required />
-              </div>
-              <div class="col-md-6">
-                <label for="email" class="form-label">Email</label>
-                <input type="email" class="form-control" id="email" required />
-              </div>
-              <div class="col-12">
-                <label for="cafea-alegere" class="form-label"
-                  >Ce cafea vrei?</label
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <h2 class="fw-bold mb-4">Întrebări frecvente</h2>
+            <div class="accordion" id="faq">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#q1"
+                    aria-expanded="true"
+                    aria-controls="q1"
+                  >
+                    Cât durează livrarea?
+                  </button>
+                </h3>
+                <div
+                  id="q1"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#faq"
                 >
-                <select class="form-select" id="cafea-alegere">
-                  <option>Etiopia Guji</option>
-                  <option>Brazilia Cerrado</option>
-                  <option>Casa Zori</option>
-                </select>
+                  <div class="accordion-body">
+                    Comenzile pleacă în 48 de ore de la confirmare. Livrarea în
+                    Moldova durează 1–3 zile.
+                  </div>
+                </div>
               </div>
-              <div class="col-12">
-                <label for="mesaj" class="form-label">Mesaj</label>
-                <textarea class="form-control" id="mesaj" rows="3"></textarea>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#q2"
+                    aria-expanded="false"
+                    aria-controls="q2"
+                  >
+                    Pot cere cafeaua măcinată?
+                  </button>
+                </h3>
+                <div
+                  id="q2"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faq"
+                >
+                  <div class="accordion-body">
+                    Da. Scrie în mesajul comenzii cum o prepari (espresso,
+                    filtru, ibric) și o măcinăm potrivit.
+                  </div>
+                </div>
               </div>
-              <div class="col-12">
-                <button type="submit" class="btn btn-zori">
-                  Trimite comanda
-                </button>
-                <p class="ok d-none mt-3 mb-0">
-                  Comanda a fost trimisă. Te contactăm în cel mult o zi.
-                </p>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#q3"
+                    aria-expanded="false"
+                    aria-controls="q3"
+                  >
+                    Cât ține cafeaua proaspătă?
+                  </button>
+                </h3>
+                <div
+                  id="q3"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faq"
+                >
+                  <div class="accordion-body">
+                    Cel mai bună este între 5 și 30 de zile de la prăjire.
+                    Păstreaz-o în pungă închisă, ferită de lumină.
+                  </div>
+                </div>
               </div>
-            </form>
+            </div>
           </div>
         </div>
       </div>
     </section>
-    <footer class="zori-footer">
-      <div class="container">© 2026 Zori. Prăjitorie de cafea din Bălți.</div>
+    <section id="contact" class="container py-5">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <h2 class="fw-bold">Comandă sau vino la o cafea</h2>
+          <p>
+            Str. Ștefan cel Mare 12, Bălți<br />Luni–Sâmbătă, 8:00–18:00<br />contact@zori.example
+          </p>
+        </div>
+        <div class="col-lg-7">
+          <form
+            class="row g-3"
+            onsubmit="
+              event.preventDefault();
+              this.querySelector('.alert').classList.remove('d-none');
+            "
+          >
+            <div class="col-md-6">
+              <label for="nume" class="form-label">Nume</label>
+              <input type="text" class="form-control" id="nume" required />
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" required />
+            </div>
+            <div class="col-12">
+              <label for="cafea-alegere" class="form-label"
+                >Ce cafea vrei?</label
+              >
+              <select class="form-select" id="cafea-alegere">
+                <option>Etiopia Guji</option>
+                <option>Brazilia Cerrado</option>
+                <option>Casa Zori</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label for="mesaj" class="form-label">Mesaj</label>
+              <textarea class="form-control" id="mesaj" rows="3"></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-dark">
+                Trimite comanda
+              </button>
+              <div class="alert alert-success d-none mt-3 mb-0">
+                Comanda a fost trimisă. Te contactăm în cel mult o zi.
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <footer class="bg-dark text-white py-4">
+      <div class="container small">
+        © 2026 Zori. Prăjitorie de cafea din Bălți.
+      </div>
     </footer>
+    <a
+      href="#acasa"
+      class="btn btn-warning rounded-circle position-fixed bottom-0 end-0 m-3 d-flex align-items-center justify-content-center"
+      style="width: 3rem; height: 3rem"
+      aria-label="Înapoi sus"
+      >↑</a
+    >
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
